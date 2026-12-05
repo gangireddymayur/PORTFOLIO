@@ -48,7 +48,7 @@ def build_resume():
   <ul>
     <li>Built <b>NerveNet</b>, a Claude-based data assistant sold to enterprise clients: customer IDs are tokenized server-side before the LLM sees them, and a <b>read-only SQL gateway on MCP</b> lets staff query live billing data in plain English.</li>
     <li>Engineer on the <a href="https://play.google.com/store/apps/details?id=in.coral.met">Bharat Smart Services</a> utility app (React, Capacitor), <b>500K+ downloads, 4.0&#9733; from 1.6K reviews</b>; wrote native Java USB-serial drivers for IR meter dongles and camera OCR reading capture.</li>
-    <li>Built <a href="https://play.google.com/store/apps/details?id=com.bharat.smarthome">Bharat Smart Home</a>, an IoT energy app (1K+ downloads, 5.0&#9733;), with Wi-Fi <b>device pairing</b> for smart plugs, switchboards and Bijli Auditor meters; I own the <b>App Store and Play Store releases</b> for both apps.</li>
+    <li>Built <a href="https://play.google.com/store/apps/details?id=com.bharat.smarthome">Bharat Smart Home</a>, an IoT energy app (1K+ downloads, 5.0&#9733;), with Wi-Fi <b>device pairing</b> for smart plugs, switchboards, Bijli Auditor meters and EV chargers; I own the <b>App Store and Play Store releases</b> for both apps.</li>
     <li>Led NILM energy disaggregation on 5-second smart-meter data: <b>XGBoost</b> beat CNNs and Transformers, reaching <b>96% F1 on geysers</b> and <b>~85%</b> on AC, fridge and washing machine.</li>
   </ul>
 </div>
