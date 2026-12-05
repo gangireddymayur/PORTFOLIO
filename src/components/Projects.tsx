@@ -26,6 +26,42 @@ const Projects: React.FC = () => {
 
   const projects: ProjectData[] = [
     {
+      id: 'mock-interviewer',
+      title: 'Mock Interviewer – Voice AI Interviewer with Scored Feedback',
+      subtitle: 'Speaks each question, listens, follows up on your answer and scores it; runs fully on your own computer',
+      category: 'ai',
+      tag: '🔬 Open-Source AI Project',
+      tech: ['LangGraph', 'LangChain', 'LlamaIndex', 'Ollama', 'FastAPI', 'faster-whisper', 'Kokoro TTS', 'Docker', 'LLM Evaluation'],
+      github: 'https://github.com/gangireddymayur/mock-interviewer',
+      screenshotFrame: 'browser',
+      screenshots: [
+        '/projects/mockinterviewer/interview-room.webp',
+        '/projects/mockinterviewer/coding.webp',
+        '/projects/mockinterviewer/report.webp',
+        '/projects/mockinterviewer/dashboard.webp',
+      ],
+      color: 'from-teal-500 to-cyan-600',
+      problem:
+        'Practising for interviews alone is hard: nobody asks follow-up questions or tells you what was weak. With more companies using AI interviewers for first rounds, I wanted a realistic way to practise that keeps the resume private.',
+      solution:
+        'Built a voice interviewer that reads a resume and job description, asks about the real experience on the resume, speaks each question, listens to the answer, decides whether to follow up, opens a code editor for coding questions and scores every answer with a stronger example answer.',
+      architecture: [
+        'LangGraph state graph with interrupt and resume for each answer, saved in a SQLite checkpointer',
+        'LangChain with a local Qwen3 8B model (Ollama) and structured output for questions, follow-ups and rubric scores',
+        'LlamaIndex question bank with nomic-embed-text embeddings',
+        'FastAPI backend, faster-whisper speech-to-text and Kokoro text-to-speech, all local',
+        'One-command installers for macOS, Linux and Windows, Docker Compose and GitHub Actions CI',
+      ],
+      challenges: [
+        'Trusting an LLM as a judge: I built a test set of weak, solid and strong answers before relying on the scores',
+        'Answers end automatically after a pause, with a setting to turn it off for people who think slowly',
+      ],
+      impact: [
+        'The scorer ranked 23 of 24 weak/solid/strong answer pairs correctly (Spearman correlation 0.93)',
+        'Resume and answers never leave the computer: no cloud calls or API keys',
+      ],
+    },
+    {
       id: 'leaflens',
       title: 'LeafLens – On-Device Plant Disease Detection',
       subtitle: 'Offline iOS & Android app with a fine-tuned CNN',
@@ -511,35 +547,6 @@ const Projects: React.FC = () => {
       impact: [
         'Improved emotion classification accuracy over single-modality models',
         'Real-time webcam mode and uploaded video processing',
-      ],
-    },
-    {
-      id: 'criminal-laws-tgpa',
-      image: '/projects/covers/criminal-laws.svg',
-      title: 'Criminal Laws by TGPA – Official Android Application',
-      subtitle: 'Telangana State Police Academy (Published on Play Store)',
-      category: 'mobile',
-      tag: '🏛️ Telangana State Police Academy',
-      tech: ['Android SDK', 'Java', 'XML', 'Mobile Security', 'Google Play Store'],
-      demo: 'https://play.google.com/store/apps/details?id=com.sphn.tgpa&hl=en_IN',
-      playStore: 'https://play.google.com/store/apps/details?id=com.sphn.tgpa&hl=en_IN',
-      color: 'from-red-500 to-orange-500',
-      problem:
-        'Law enforcement officers needed instant, offline access to complex Indian criminal legal codes, including comparative analysis between old and new criminal laws during field operations.',
-      solution:
-        'Developed an official Android application for the Telangana State Police Academy featuring categorized legal chapters, old vs new law comparison tools, and fast search indexing.',
-      architecture: [
-        'Structured local database for instant offline law search',
-        'Comparative side-by-side legal text viewing engine',
-        'Collaborated with TGPA officials and faculty for verification',
-      ],
-      challenges: [
-        'Optimizing legal text indexing for instant keyword search results without latency',
-        'Meeting Google Play Store official government app publishing guidelines',
-      ],
-      impact: [
-        'Published on Google Play: 1K+ downloads and a 5.0★ rating from 84 reviews by Telangana police personnel',
-        'Significantly reduced time required for officers to verify legal sections',
       ],
     },
     {

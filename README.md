@@ -8,7 +8,7 @@ Personal portfolio of Mayur Gangireddy, a software engineer working across mobil
 
 ## What's inside
 
-- **Projects** with case studies and real (redacted) app screenshots: a 500K+ download utility app, an IoT smart-home app, a police academy app, and client systems for temple donations, hostel management and digital signage
+- **Projects** with case studies and real (redacted) app screenshots: a 500K+ download utility app, an IoT smart-home app, open-source AI projects (Mock Interviewer, Plant Health RAG, LeafLens, Chhupan Chhupai), and client systems for temple donations, hostel management and digital signage
 - **Architecture** diagrams for the main systems
 - **Experience** timeline, skills, and short technical articles
 - **Resume** as a one-page PDF, generated from HTML

@@ -14,12 +14,12 @@ def build_resume():
 <style>
   @page { size: A4; margin: 9mm 12mm 8mm 12mm; }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: "Charter", "Georgia", "Times New Roman", serif; font-size: 10pt; line-height: 1.28; color: #111; }
+  body { margin: 0; font-family: "Charter", "Georgia", "Times New Roman", serif; font-size: 10pt; line-height: 1.26; color: #111; }
   a { color: #1d4ed8; text-decoration: underline; text-decoration-color: #93c5fd; text-decoration-thickness: 1.5px; text-underline-offset: 2px; }
   .name { text-align: center; font-size: 22pt; font-weight: 700; letter-spacing: .01em; }
   .contact { text-align: center; font-size: 9pt; margin-top: 3px; white-space: nowrap; }
   .contact .sep { margin: 0 5px; color: #555; }
-  h2 { font-size: 13pt; font-weight: 600; margin: 10px 0 4px; padding-bottom: 1px; border-bottom: 1px solid #333; }
+  h2 { font-size: 13pt; font-weight: 600; margin: 9px 0 3px; padding-bottom: 1px; border-bottom: 1px solid #333; }
   .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
   .item { margin-top: 5px; }
   .item:first-of-type { margin-top: 2px; }
@@ -54,19 +54,20 @@ def build_resume():
 </div>
 
 <div class="item">
-  <div class="row"><span class="t">Android Developer</span><span class="d">Mar 2024 &ndash; Aug 2024</span></div>
-  <div class="row"><span class="sub">Telangana State Police Academy (TGPA), Hyderabad</span></div>
-  <ul>
-    <li>Sole developer of <a href="https://play.google.com/store/apps/details?id=com.sphn.tgpa&amp;hl=en_IN">Criminal Laws by TGPA</a>, the academy's official legal app for officers (<b>1K+ downloads, 5.0&#9733; from 84 reviews</b>), with <b>offline search under 50 ms</b> (SQLite FTS) and old-vs-new law comparison.</li>
-  </ul>
-</div>
-
-<div class="item">
   <div class="row"><span class="t">Internships</span><span class="d">Nov 2023 &ndash; Apr 2025</span></div>
   <div class="sub">EY GDS &times; AICTE: MERN modules with REST APIs and JWT auth &middot; Acmegrade: Java Android apps with SQLite</div>
 </div>
 
 <h2>Projects</h2>
+
+<div class="item">
+  <div class="row"><span class="t">Mock Interviewer: Voice AI Interviewer with Scored Feedback <span class="links">| <a href="https://github.com/gangireddymayur/mock-interviewer">GitHub</a></span></span></div>
+  <div class="sub">LangGraph, LangChain, LlamaIndex, Ollama (Qwen3 8B), FastAPI, faster-whisper, Kokoro TTS, Docker</div>
+  <ul>
+    <li>Interviews out loud from a resume and job description: a <b>LangGraph</b> state machine pauses for each spoken answer, asks follow-ups and resumes from a SQLite checkpoint.</li>
+    <li>Evaluated the LLM judge before trusting it: <b>23 of 24</b> answer pairs ranked correctly (<b>Spearman 0.93</b>); ships with Docker.</li>
+  </ul>
+</div>
 
 <div class="item">
   <div class="row"><span class="t">LeafLens: On-Device Plant Disease Detection <span class="links">| <a href="https://github.com/gangireddymayur/leaflens">GitHub</a> &middot; <a href="https://github.com/gangireddymayur/leaflens/releases/latest">Android APK</a></span></span></div>
@@ -99,7 +100,7 @@ def build_resume():
 <div class="skills">
   <div><b>Languages:</b> Python, TypeScript, JavaScript, Java, Kotlin, SQL, Dart</div>
   <div><b>Machine Learning:</b> PyTorch, ONNX Runtime, XGBoost, Scikit-Learn, YOLOv8, OpenCV</div>
-  <div><b>LLMs &amp; Agents:</b> RAG, Embeddings, Vector Search, LLM Agents, LLM Evaluation, MCP, Ollama</div>
+  <div><b>LLMs &amp; Agents:</b> LangGraph, LangChain, LlamaIndex, RAG, Embeddings, Vector Search, LLM Evaluation, MCP, Ollama, Speech (Whisper, TTS)</div>
   <div><b>Backend &amp; Data:</b> Node.js, Express, FastAPI, REST APIs, PostgreSQL, MySQL, SQLite, DuckDB, Firebase</div>
   <div><b>Mobile &amp; Web:</b> Android (Java, Kotlin, Jetpack Compose), Capacitor, iOS WidgetKit, Flutter, React, Tailwind CSS</div>
   <div><b>Tools:</b> Git, GitHub Actions, Docker, Linux, Xcode, Android Studio, App Store Connect, Google Play Console</div>
@@ -145,7 +146,7 @@ def build_resume():
         "/Title": "Mayur Gangireddy - Resume",
         "/Author": "Mayur Gangireddy",
         "/Subject": "Software Engineer - AI/ML, Full-Stack & Mobile",
-        "/Keywords": "Software Engineer, AI/ML, Python, TypeScript, React, Android, MCP",
+        "/Keywords": "Software Engineer, AI/ML, LangGraph, LangChain, LlamaIndex, RAG, Python, TypeScript, React, Android, MCP",
         "/Creator": "Mayur Gangireddy",
         "/Producer": "Mayur Gangireddy",
     })

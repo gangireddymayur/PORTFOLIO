@@ -8,7 +8,7 @@ const Achievements: React.FC = () => {
       title: 'Google Play & App Store Publisher',
       category: 'Mobile Engineering',
       description:
-        'Engineered and published official production applications live on Google Play and Apple App Store (Bharat Smart Services, Bharat Smart Home, TGPA).',
+        'Engineered and published official production applications live on Google Play and Apple App Store (Bharat Smart Services and Bharat Smart Home).',
       icon: Globe,
       color: 'text-emerald-400',
       badge: 'Play & App Store Published',

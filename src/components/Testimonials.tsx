@@ -6,15 +6,6 @@ const Testimonials: React.FC = () => {
   const endorsements = [
     {
       quote:
-        'Mayur contributed significantly to structuring our criminal laws repository app. His ability to build an efficient offline search engine and side-by-side law comparison UI delivered immense value to our academy officers.',
-      author: 'Telangana State Police Academy (TGPA)',
-      role: 'Institutional Collaboration & Play Store App Project',
-      icon: ShieldCheck,
-      badge: 'Official Play Store Release',
-      color: 'text-emerald-400',
-    },
-    {
-      quote:
         'Demonstrated strong proficiency in building full-stack web microservices, REST API integration, and modern React component design during the 6-week MERN stack internship program.',
       author: 'EY Global Delivery Services × AICTE',
       role: 'Web Development Internship Cohort',
@@ -41,18 +32,18 @@ const Testimonials: React.FC = () => {
         <div className="text-center max-w-3xl mx-auto mb-14 space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-mono">
             <MessageSquare className="w-3.5 h-3.5" />
-            <span>INSTITUTIONAL ENDORSEMENTS</span>
+            <span>ENDORSEMENTS</span>
           </div>
           <h2 className="text-4xl sm:text-5xl font-extrabold text-white tracking-tight">
             Collaboration & Feedback
           </h2>
           <p className="text-zinc-400 text-base sm:text-lg">
-            Recognition and feedback from institutional project stakeholders, academic mentorship, and production engineering peers.
+            Feedback from industry programs and production engineering peers.
           </p>
         </div>
 
         {/* Cards Grid */}
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
           {endorsements.map((item, idx) => {
             const Icon = item.icon;
             return (

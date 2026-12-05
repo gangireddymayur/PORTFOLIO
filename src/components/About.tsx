@@ -89,11 +89,11 @@ const About: React.FC = () => {
               </h3>
               
               <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
-                I'm a software engineer (B.Tech CSE, AI & ML, 2025) who works across machine learning, backend and mobile. Most of my work runs in production: 3 apps on Google Play and the App Store and client systems running live at temples and hostels. On the ML side I've built a privacy-preserving LLM data assistant on MCP and led energy-disaggregation research on smart-meter data.
+                I'm a software engineer (B.Tech CSE, AI & ML, 2025) who works across machine learning, backend and mobile. Most of my work runs in production: 2 apps on Google Play and the App Store and client systems running live at temples and hostels. On the ML side I've built a privacy-preserving LLM data assistant on MCP and led energy-disaggregation research on smart-meter data.
               </p>
 
               <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
-                My work spans non-intrusive load monitoring (NILM) research on smart meter data at <strong className="text-white">Bharat Smart Services</strong>, publishing official government law enforcement apps for the <strong className="text-white">Telangana State Police Academy</strong>, and building enterprise platforms like <strong className="text-white">Hostel Hub Pro</strong> and <strong className="text-white">SignageHub</strong>.
+                At <strong className="text-white">Bharat Smart Services</strong> my work spans non-intrusive load monitoring (NILM) research on smart meter data and the Bharat Smart Services and Bharat Smart Home apps. Outside work I build open-source AI projects like <strong className="text-white">Mock Interviewer</strong>, and enterprise platforms like <strong className="text-white">Hostel Hub Pro</strong> and <strong className="text-white">SignageHub</strong>.
               </p>
 
               <div className="pt-4 border-t border-white/10">

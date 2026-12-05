@@ -105,22 +105,6 @@ const Experience: React.FC = () => {
       ],
     },
     {
-      role: 'Android Application Developer',
-      company: 'Telangana State Police Academy (TGPA)',
-      location: 'Hyderabad, India',
-      period: 'Mar 2024 – Aug 2024',
-      type: 'work',
-      playStore: 'https://play.google.com/store/apps/details?id=com.sphn.tgpa&hl=en_IN',
-      description:
-        'Designed, built, and deployed an official legal repository Android application published on the Google Play Store.',
-      achievements: [
-        'Implemented structured legal section comparisons between old and new Indian criminal laws',
-        'Built high-speed offline search indexing enabling instant section retrieval for officers on duty',
-        'Worked directly with TGPA faculty and senior officials to ensure legal data integrity',
-        'Successfully published and maintained the application live on the Google Play Store',
-      ],
-    },
-    {
       role: 'Android App Development Intern',
       company: 'Acmegrade',
       location: 'Remote',
